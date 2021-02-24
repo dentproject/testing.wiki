@@ -2,6 +2,7 @@
 
 - [Test Working Group](#test-working-group)
   - [Welcome](#welcome)
+  - [TWG Representatives](#twg-representatives)
   - [TWG Charter](#twg-charter)
   - [Motivation](#motivation)
   - [Scope](#scope)
@@ -11,6 +12,14 @@ Welcome to test working group for DENT OS project. The DENT TWG was formed in Ja
 
 Please join the [TWG mailing list](https://lists.dent.dev/g/testing).</br>
 TWG meets every 2 weeks. Please register for [TWG Zoom meeting](https://zoom.us/j/99616631772?pwd=V0dVYmlrYjBXZ1NKcEt1YnBZTWQxQT09).
+
+## TWG Representatives
+| Company     | Representatives                       |
+| ----------- | ---------------------------------     |
+| Amazon      | Sandeep Nagaraja, Chetan Murthy       |
+| Keysight    | Manodipto Ghose, Mircea Dan Gheorge   |
+| Aviz        | Vishal Shukla, Naresh Kumar           |
+| Edgecore    | Tasking Ucpinar                       |
 
 ## TWG Charter
 In line with the goals and motivations for DENT OS project and under the guidance of DENT technical steering committe (TSC) the DENT TWG's charter will include the following:
