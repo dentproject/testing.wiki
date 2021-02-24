@@ -1,0 +1,45 @@
+# Test Working Group
+
+- [Test Working Group](#test-working-group)
+  - [Welcome](#welcome)
+  - [TWG Charter](#twg-charter)
+  - [Motivation](#motivation)
+  - [Scope](#scope)
+
+## Welcome
+Welcome to test working group for DENT OS project. The DENT TWG was formed in January 2021 to help DENT community build and maintain test content. 
+
+Please join the [TWG mailing list](https://lists.dent.dev/g/testing).</br>
+TWG meets every 2 weeks. Please register for [TWG Zoom meeting](https://zoom.us/j/99616631772?pwd=V0dVYmlrYjBXZ1NKcEt1YnBZTWQxQT09).
+
+## TWG Charter
+In line with the goals and motivations for DENT OS project and under the guidance of DENT technical steering committe (TSC) the DENT TWG's charter will include the following:
+* Define processes that ensures DENT OS maintains the following:
+    * Quality of code, automation runs and physical condition of labs 
+    * Ability to choose the right lab and deploy OS for testing.
+    * A vendor neutral environment for testing.
+    * Support inter-op testing.
+* Continuous test process and infrastructure improvement.
+* Build and maintain community test bed (subject to resource and support availability from members)
+* Long term vision: 5 years down the line (TSC to determine and TWG can add to charter)
+
+## Motivation
+As we move along the process of test development and maintenance for DENT project the high level motivation for this are as listed below.
+* Provide a single productionable branch for opensource NOSes
+* Support active co-development on community branch(es)
+* Establish rules and processes to avoid instabilities
+* Minimize instabilities caused by incoming PRs
+
+## Scope
+DENT TWG will focus on two lines of test execution to make sure quality standards are met at each phase. 
+* Functional tests in community and member labs with the below goals:
+  * Setting Measurable Common Goals
+  * Common Development and Test Environment
+  * Strict Code Commit Standards
+* System integration test in community and optionally at member labs with below goals:
+  * Test plans for Inter-op and system
+  * Test automation for system
+  * Review board
+  * Use case coverage (retail)
+
+Visit the Dent Project website at [dent.dev](https://dent.dev/)
