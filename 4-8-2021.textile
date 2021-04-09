@@ -1,0 +1,16 @@
+HI All,
+ 
+Meeting notes are also posted  https://github.com/dentproject/testing/wiki/3_25_2021
+•	Taskin from Edgecore presented LaaS solution
+o	Once we set LaaS up in the community lab, DENT users have to download a binary that they can run to send a request to reserve the DENT testbeds.
+o	Attached is the quick start guide
+
+•	Marvell, will send instructions on how to run the test cases.
+•	Sandeep can you please share a status on upstreaming Amazon test cases?
+•	Andy B from Keysight presented Open TGEN API from Keysight. 
+o	https://github.com/open-traffic-generator
+•	Recording of the Meeting is available at
+o	https://zoom.us/rec/play/txMKWRiIcn0j39oBc1bS-ybFQ5JCYcuToVU0As17za8XheC8jtLpsBxDybHdpr2z45yWB9ZkBmONM5Fr.ZBCop1ZcNak5Oh9e?continueMode=true&_x_zm_rtaid=_edWnscZRKuQf47KMYOt9g.1618009200072.f0b68ceda9d1073e01697a84692a52e1&_x_zm_rhtaid=827
+
+Thanks
+Mano
