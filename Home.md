@@ -51,4 +51,22 @@ DENT TWG will focus on two lines of test execution to make sure quality standard
   * Review board
   * Use case coverage (retail)
 
+## SIT test bed charter
+* Setup is dedicated to run system test regression fully automated as part of CI/CD pipeline. Intention is to maintain 100% setup utilization.
+* As number of branches, builds and test cases increase, and it is not possible to run every build only best builds will be selected for SIT (feature test results may be used)
+* Debugging:
+    * In case of failures, logs will be collected and made available automatically for debugging. Issue owner will be determined in TWG triage meeting.
+    * In case the required info for a bug is not available, enhancements will be made to collect the required info.
+    * If a bug cannot be reproduced on feature test setup, or vendor SIT setup, and logs are not sufficient, on case-by-case basis access to setup may be provided for limited time.
+* Neutrality: 
+    * Setup not to be used to gain competitive intelligence on participant members. 
+    * Only SIT cases defined in the GitHub testing repo can be executed. 
+    * Customer demos to be requested by DENT TWG or DENT marketing. It must be scheduled ahead of time (Minimum 2days) and involve Keysight lab personnel to facilitate.
+
+## SIT Testbed SLA
+* 24 x 7 up time on SIT automated test bed and availability of test results/logs
+* Daily 4 hours of test bed access for debugging during first 6 months of operation – Mon to Fri 
+* 4 hours a week resource from Keysight to support lab infrastructure for first 6 months of operation. 
+* Failure triaging to be owned by the community. TWG will facilitate regular triage meetings
+
 Visit the Dent Project website at [dent.dev](https://dent.dev/)
