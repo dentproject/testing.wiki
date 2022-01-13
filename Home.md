@@ -6,6 +6,8 @@
   - [TWG Charter](#twg-charter)
   - [Motivation](#motivation)
   - [Scope](#scope)
+  - [Test prerequisite for Code Commit](#Test-prerequisite-for-Code-Commit)
+  - [Type of test beds](#Type-of-test-beds)
   - [SIT test bed charter](#SIT-test-bed-charter)
   - [SIT Testbed SLA](#SIT-Testbed-SLA)
 
@@ -52,6 +54,12 @@ DENT TWG will focus on two lines of test execution to make sure quality standard
   * Test automation for system
   * Review board
   * Use case coverage (retail)
+
+## Test prerequisite for Code Commit 
+![image](https://user-images.githubusercontent.com/48329728/149391324-ae9bfc26-2b0f-42c1-aa94-6e918212f613.png)
+
+## Type of test beds
+![image](https://user-images.githubusercontent.com/48329728/149391622-bf0a245c-0d5d-40fd-8dfa-e8de83a28c9b.png)
 
 ## SIT test bed charter
 * Setup is dedicated to run system test regression fully automated as part of CI/CD pipeline. Intention is to maintain 100% setup utilization.
