@@ -6,6 +6,8 @@
   - [TWG Charter](#twg-charter)
   - [Motivation](#motivation)
   - [Scope](#scope)
+  - [SIT test bed charter](#SIT test bed charter)
+  - [SIT Testbed SLA](#SIT Testbed SLA)
 
 ## Welcome
 Welcome to test working group for DENT OS project. The DENT TWG was formed in January 2021 to help DENT community build and maintain test content. 
