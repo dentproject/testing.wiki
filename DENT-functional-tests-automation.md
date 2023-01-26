@@ -2,7 +2,7 @@ This page contains the development plan and status of automated test cases for t
 
 Phase | Features/Deliverables | Total | Ready by End of January 2023
 -- | -- | -- | --
-___Phase 1___ | _Specified tests are ported from tests provided by MISL_ | _124_ |  
+___Phase 1___ | _Specified tests are ported from tests provided by Marvell_ | _124_ |  
   | L1 | 21 | 0
   | Bridging | 28 | 18
   | VLAN | 21 | 16
