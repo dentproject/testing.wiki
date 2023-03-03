@@ -6,6 +6,6 @@ ___Phase 1___ | _Specified tests are ported from tests provided by Marvell_ | 12
   | L1 | 21 | - | 5/2 | 21
   | Bridging | 28 | 18 / 14 | 28/27 | 28
   | VLAN | 21 | 16 / 13 | 21/20 | 21
-  | IPv4   Routing | 30 | 10 / 30 | 30/30 | -
+  | IPv4   Routing | 30 | 10 / 30 | 30/30 | 30
   | ACL | 14 | - | 5/18 | 18
   | QoS | 10 | - | -/4 | 10
