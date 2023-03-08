@@ -1,11 +1,11 @@
-**## Testing Wiki**
+## Testing Wiki**
 
-* ### [Home](https://github.com/dentproject/testing/wiki)
+### [Home](https://github.com/dentproject/testing/wiki)
 
-**### Functional testing updates**
+### Functional testing updates**
 > * [Status](https://github.com/dentproject/testing/wiki/DENT-functional-tests-automation)
 
-**### SIT test results**
+### SIT test results**
 > *[March_7_2023](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
 
 **### Archive meeting notes**
