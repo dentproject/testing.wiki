@@ -20,10 +20,9 @@ TWG meets every 2 weeks. Please register for [TWG Zoom meeting](https://zoom.us/
 ## TWG Representatives
 | Company     | Representatives                       |
 | ----------- | ---------------------------------     |
-| Amazon      | Sandeep Nagaraja, Chetan Murthy       |
+| Amazon      | Sandeep Nagaraja, Chetan Murthy, Taskin Ucpinar       |
 | Keysight    | Manodipto Ghose, Mircea Dan Gheorge   |
-| Aviz        | Vishal Shukla, Naresh Kumar           |
-| Edgecore    | Taskin Ucpinar                       |
+
 
 ## TWG Charter
 In line with the goals and motivations for DENT OS project and under the guidance of DENT technical steering committe (TSC) the DENT TWG's charter will include the following:
