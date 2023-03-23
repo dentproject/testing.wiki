@@ -7,6 +7,8 @@
 
 ### SIT test results
 * [2023-03-07](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
+* [2023-03-22](https://github.com/dentproject/testing/wiki/DENT_SIT_2023_03_22)
+
 
 **### Archive meeting notes**
 * [02_10_2021](https://github.com/dentproject/testing/wiki/02_10_2021)
