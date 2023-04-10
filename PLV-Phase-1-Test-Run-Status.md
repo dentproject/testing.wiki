@@ -135,9 +135,9 @@
 |                     |
 | QoS (10 tests)      |
 | 1                   | QoSL2ClassPrecedence.py                              | test_qos_class_precedence[L2]                                                                                                                | +        | PASS            |
-| 2                   | test_qos_class_precedence[L3]                        | +                                                                                                                                            | PASS     |
+| 2                   |                                                      | test_qos_class_precedence[L3]                        | +                                                                                                                                            | PASS     |
 | 3                   | QosShaperRateLimit.py                                | test_qos_shaper[L2]                                                                                                                          | +        | PASS            |
-| 4                   | test_qos_shaper[L3]                                  | +                                                                                                                                            | PASS     |
+| 4                   |                                                      | test_qos_shaper[L3]                                  | +                                                                                                                                            | PASS     |
 | 5                   | QoSDscpRemarking.py                                  | test_qos_dscp_remarking                                                                                                                      | +        | PASS            |
 | 6                   | QoSDefaultPrio.py                                    | test_qos_default_prio                                                                                                                        | +        | PASS            |
 | 7                   | QoSL2TrustModeSp.py                                  | test_qos_trust_mode[L2, SP]                                                                                                                  | +        | PASS            |
