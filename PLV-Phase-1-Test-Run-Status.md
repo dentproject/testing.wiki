@@ -35,6 +35,7 @@
 | 20 | 3_4_2_AllPortSupportedModesMulticast | test_all_supported_modes_multicast | + | PASS |
 | 21 | 3_4_1_AllPortSupportedModesBroadcast | test_all_supported_modes_broadcast | + | PASS |
 | | | | |
+
 | Bridging (21 tests) |
 | 1                   | Bridging_admin_state_down_up_flow                    | test_bridging_admin_state_down_up                                                                                                            | +        | PASS            |
 | 2                   | Bridging_aging_refresh_flow                          | test_bridging_ageing::test_bridging_ageing_refresh                                                                                           | +        | PASS            |
