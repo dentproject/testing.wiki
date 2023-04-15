@@ -153,6 +153,6 @@
 |10                 |test_qos_trust_mode[L3, WRR]                                      |+       |PASS  |       |
 
 Open issues:
-[Wrong result of parse_show method off LinuxEthtoolImpl class](https://github.com/dentproject/testing/issues/205)
-[Observation: IXIA responds with execution result but the task might be still ongoing](https://github.com/dentproject/testing/issues/308)
-[L1 port state test fails to wait for device to reboot](https://github.com/dentproject/testing/issues/309)
+* [Wrong result of parse_show method off LinuxEthtoolImpl class](https://github.com/dentproject/testing/issues/205)
+* [Observation: IXIA responds with execution result but the task might be still ongoing](https://github.com/dentproject/testing/issues/308)
+* [L1 port state test fails to wait for device to reboot](https://github.com/dentproject/testing/issues/309)
