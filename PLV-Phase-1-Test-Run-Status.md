@@ -58,8 +58,8 @@
 |20                 |test_bridging_learning_illegal_address                            |+       |PASS  |       |
 |21                 |test_bridging_relearning_on_different_vlans                       |+       |PASS  |       |
 |22                 |test_bridging_mac_table_size                                      |+       |PASS  |       |
-|23                 |test_bridging_packets_oversize                                    |+       |PASS  |       |
-|24                 |test_bridging_packets_undersize                                   |+       |PASS  |       |
+|23                 |test_bridging_packets_oversize                                    |+       |FAIL  |https://github.com/dentproject/testing/issues/308|
+|24                 |test_bridging_packets_undersize                                   |+       |FAIL  |https://github.com/dentproject/testing/issues/308|
 |25                 |test_bridging_remove_restore_from_vlan                            |+       |PASS  |       |
 |26                 |test_bridging_robustness_macs                                     |+       |PASS  |       |
 |27                 |test_bridging_static_entries                                      |+       |PASS  |       |
@@ -78,10 +78,10 @@
 |10                 |test_ipv4_default_gw                                              |+       |PASS  |       |
 |11                 |test_ipv4_dynamic_arp                                             |+       |PASS  |       |
 |12                 |test_ipv4_en_dis_fwd                                              |+       |PASS  |       |
-|13                 |test_ipv4_fragmentation                                           |+       |XFAIL |       |
+|13                 |test_ipv4_fragmentation                                           |+       |XFAIL |DENT does not support fragmentation|
 |14                 |test_ipv4_fwd_disable                                             |+       |PASS  |       |
 |15                 |test_ipv4_icmp_disabled                                           |+       |PASS  |       |
-|16                 |test_ipv4_oversized_mtu                                           |+       |XFAIL |       |
+|16                 |test_ipv4_oversized_mtu                                           |+       |XFAIL |DENT does not support fragmentation|
 |17                 |test_ipv4_nexthop_route                                           |+       |PASS  |       |
 |18                 |test_ipv4_nexthop_static_route                                    |+       |PASS  |       |
 |19                 |test_ipv4_not_connected_gw                                        |+       |PASS  |       |
@@ -98,18 +98,18 @@
 |30                 |test_ipv4_two_routes_to_same_net                                  |+       |PASS  |       |
 |                   |
 |L1 (21 tests)      |
-|1                  |test_l1_autodetect_10_full                                        |+       |PASS  |       |
+|1                  |test_l1_autodetect_10_full                                        |+       |FAIL  |https://github.com/dentproject/testing/issues/308|
 |2                  |test_l1_autodetect_10_half                                        |+       |PASS  |       |
-|3                  |test_l1_autodetect_100_full                                       |+       |PASS  |       |
+|3                  |test_l1_autodetect_100_full                                       |+       |FAIL  |https://github.com/dentproject/testing/issues/308|
 |4                  |test_l1_autodetect_100_half                                       |+       |PASS  |       |
 |5                  |test_l1_autodetect_1000_full                                      |+       |PASS  |       |
-|6                  |test_l1_settings_autodetect                                       |+       |PASS  |       |
+|6                  |test_l1_settings_autodetect                                       |+       |FAIL  |https://github.com/dentproject/testing/issues/205|
 |7                  |test_l1_autoneg_10_full                                           |+       |PASS  |       |
 |8                  |test_l1_autoneg_10_half                                           |+       |PASS  |       |
 |9                  |test_l1_autoneg_100_full                                          |+       |PASS  |       |
 |10                 |test_l1_autoneg_100_half                                          |+       |PASS  |       |
 |11                 |test_l1_autoneg_1000_full                                         |+       |PASS  |       |
-|12                 |test_l1_settings_autoneg                                          |+       |PASS  |       |
+|12                 |test_l1_settings_autoneg                                          |+       |FAIL  |https://github.com/dentproject/testing/issues/205|
 |13                 |test_l1_forced_speed_10_full                                      |+       |PASS  |       |
 |14                 |test_l1_forced_speed_10_half                                      |+       |PASS  |       |
 |15                 |test_l1_forced_speed_100_full                                     |+       |PASS  |       |
@@ -117,7 +117,7 @@
 |17                 |test_l1_forced_speed_1000_full                                    |+       |PASS  |       |
 |18                 |test_l1_forced_speed_10000_full                                   |+       |PASS  |       |
 |19                 |test_l1_mixed_speed                                               |+       |PASS  |       |
-|20                 |test_link_up_state_software_power_cycle                           |+       |PASS  |       |
+|20                 |test_link_up_state_software_power_cycle                           |+       |FAIL  |https://github.com/dentproject/testing/issues/309|
 |21                 |test_l1_port_state_status                                         |+       |PASS  |       |
 |                   |
 |ACL (18 tests)     |
@@ -130,7 +130,7 @@
 |7                  |test_acl_all_selectors[shared_block-tagged-pass]                  |+       |PASS  |       |
 |8                  |test_acl_all_selectors[shared_block-tagged-drop]                  |+       |PASS  |       |
 |9                  |test_acl_all_selectors[shared_block-tagged-trap]                  |+       |PASS  |       |
-|10                 |test_acl_all_selectors[shared_block-untagged-pass]                |+       |FAIL  |       |
+|10                 |test_acl_all_selectors[shared_block-untagged-pass]                |+       |PASS  |       |
 |11                 |test_acl_all_selectors[shared_block-untagged-drop]                |+       |PASS  |       |
 |12                 |test_acl_all_selectors[shared_block-untagged-trap]                |+       |PASS  |       |
 |13                 |test_acl_all_selectors[port-tagged-pass]                          |+       |PASS  |       |
