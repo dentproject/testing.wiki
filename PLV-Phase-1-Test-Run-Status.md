@@ -155,4 +155,5 @@
 Open issues:
 * [Wrong result of parse_show method off LinuxEthtoolImpl class](https://github.com/dentproject/testing/issues/205)
 * [Observation: IXIA responds with execution result but the task might be still ongoing](https://github.com/dentproject/testing/issues/308)
+  * [PR #307 - Update function param, add wait to tests](https://github.com/dentproject/testing/pull/307)
 * [L1 port state test fails to wait for device to reboot](https://github.com/dentproject/testing/issues/309)
