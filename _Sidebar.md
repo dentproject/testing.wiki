@@ -6,6 +6,9 @@
 * [Status](https://github.com/dentproject/testing/wiki/DENT-functional-tests-automation)
 * [Phase 1 Test Results](https://github.com/dentproject/testing/wiki/PLV-Phase-1-Test-Run-Status)
 
+### Functional test results
+* [2023-04-30](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
+
 ### SIT test results
 * [2023-03-07](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
 * [2023-03-22](https://github.com/dentproject/testing/wiki/DENT_SIT_2023_03_22)
