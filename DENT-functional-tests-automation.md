@@ -10,7 +10,7 @@ ___Phase 1___ | _Specified tests are ported from tests provided by Marvell_ | 12
   | ACL | 14 | - | 5/18 | 18/18
   | QoS | 10 | - | -/4 | 10/10
  |  |  |  | Expected by End of Apr-23 /<br>Actual (including PRs in progress) | Expected by 19th of May-23 /<br>Actual (including PRs in progress)  | --
-___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90 | _67 / 71_ | _90 / 90_ | --
+___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90 | _67 / 62_ | _90 / 77_ | --
   | Port Isolation | 11 | 11/9 | 11/11 | --
   | Policer DP | 18 | 14/16 | 18/16 | --
   | IPv6 | 15 | 10/4 | 15/13 | --
