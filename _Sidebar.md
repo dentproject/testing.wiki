@@ -7,7 +7,7 @@
 * [Phase 1 Test Results](https://github.com/dentproject/testing/wiki/PLV-Phase-1-Test-Run-Status)
 
 ### Functional test results
-* [2023-04-30](https://github.com/dentproject/testing/wiki/2023-04-30-AC3X)
+* [2023-04-30 AC3X](https://github.com/dentproject/testing/wiki/2023-04-30-AC3X)
 
 ### SIT test results
 * [2023-03-07](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
