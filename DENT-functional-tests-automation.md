@@ -12,8 +12,8 @@ ___Phase 1___ | _Specified tests are ported from tests provided by Marvell_ | 12
  |  |  |  | Expected by End of Apr-23 /<br>Actual (including PRs in progress) | Expected by 19th of May-23 /<br>Actual (including PRs in progress)  | --
 ___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90 | _67 / 90_ | _90 / 90_ | --
   | Port Isolation | 11 | 11/11 | 11/11 | --
-  | Policer DP | 18 | 18/14 | 18/18 | --
-  | IPv6 | 15 | 15/10 | 15/15 | --
+  | Policer DP | 18 | 18/14 | 18/16 | --
+  | IPv6 | 15 | 15/10 | 15/13 | --
   | IGMP Snooping | 7 | 7/7 | 7/7 | --
-  | Storm Control | 14 | 14/10 | 14/14 | --
-  | Devlink | 25 | 25/15 | 25/25 | --
+  | Storm Control | 14 | 14/10 | 14/13 | --
+  | Devlink | 25 | 25/15 | 25/17 | --
