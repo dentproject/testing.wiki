@@ -5,6 +5,7 @@
 ### Functional testing updates
 * [Status](https://github.com/dentproject/testing/wiki/DENT-functional-tests-automation)
 * [Phase 1 Test Results](https://github.com/dentproject/testing/wiki/PLV-Phase-1-Test-Run-Status)
+* [Phase 2 Test Results](https://github.com/dentproject/testing/wiki/Phase-2-test-results)
 
 ### Functional test results
 * [2023-04-30 AC3X](https://github.com/dentproject/testing/wiki/2023-04-30-AC3X)
