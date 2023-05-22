@@ -19,6 +19,8 @@
 | XFAIL   | 2     |
 | SKIPPED | 19    |
 
+[Pytest report](https://github.com/plvisiondevs/dent-test-results/blob/main/2023-05-21/2305220302_basic_agg1_suite_group_functional.html)
+
 Fails:
 * Phase 1:
   * Bridging: 4
@@ -36,6 +38,8 @@ Fails:
 | XPASS   | 0     |
 | XFAIL   | 2     |
 | SKIPPED | 2     |
+
+[Pytest report](https://github.com/plvisiondevs/dent-test-results/blob/main/2023-05-21/2305220309_basic_infra2_suite_group_functional.html)
 
 Fails:
 * Phase 1:
