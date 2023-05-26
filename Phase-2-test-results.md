@@ -18,6 +18,7 @@
 | XPASS   | 1     | 0     | 0     | 0     |
 | XFAIL   | 1     | 2     | 2     | 2     |
 | SKIPPED | 0     | 0     | 19    | 19    |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023_04_30/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023_05_07/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-05-21/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-05-26/basic_agg1_suite_group_functional.html) |
 
 Opened issues:
 * [test_igmp_snooping_modified_query fails with absent Mdb entry for port](https://github.com/dentproject/testing/issues/337)
@@ -33,6 +34,7 @@ Opened issues:
 | XPASS   | 1     | 0     | 0     | 0     |
 | XFAIL   | 1     | 2     | 2     | 2     |
 | SKIPPED | 0     | 0     | 2     | 2     |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023_04_30/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023_05_07/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-05-21/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-05-26/basic_infra2_suite_group_functional.html) |
 
 Opened issues:
 * [test_igmp_snooping_modified_query fails with absent Mdb entry for port](https://github.com/dentproject/testing/issues/337)
