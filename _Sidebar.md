@@ -17,6 +17,8 @@
 * [2023-05-25 Aldrin2](https://github.com/dentproject/testing/wiki/2023-05-25-Aldrin2)
 * [2023-05-26 AC3X](https://github.com/dentproject/testing/wiki/2023-05-26-AC3x)
 * [2023-05-26 Aldrin2](https://github.com/dentproject/testing/wiki/2023-05-26-Aldrin2)
+* [2023-05-28 AC3X](https://github.com/dentproject/testing/wiki/2023-05-28-AC3x)
+* [2023-05-28 Aldrin2](https://github.com/dentproject/testing/wiki/2023-05-28-Aldrin2)
 
 ### SIT test results
 * [2023-03-07](https://github.com/dentproject/testing/wiki/DENT_SIT_3_7_23)
