@@ -10,10 +10,21 @@ ___Phase 1___ | _Specified tests are ported from tests provided by Marvell_ | 12
   | ACL | 14 | - | 5/18 | 18/18
   | QoS | 10 | - | -/4 | 10/10
  |  |  |  | Expected by End of Apr-23 /<br>Actual (including PRs in progress) | Expected by 19th of May-23 /<br>Actual (including PRs in progress) / Not merged PRs | --
-___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90 | _67 / 62_ | _90 / 90 / 6_ | --
-  | Port Isolation | 11 | 11/9 | 11/11/0 | --
-  | Policer DP | 18 | 14/16 | 18/18/1 | --
+___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90 | _67 / 62_ | _90 / 90 / 2_ | --
+  | Port Isolation | 11 | 11/9 | 11/11/1 | --
+  | Policer DP | 18 | 14/16 | 18/18/0 | --
   | IPv6 | 15 | 10/4 | 15/15/1 | --
-  | IGMP Snooping | 7 | 7/6 | 7/7/1 | --
-  | Storm Control | 14 | 10/10 | 14/14/1 | --
+  | IGMP Snooping | 7 | 7/6 | 7/7/0 | --
+  | Storm Control | 14 | 10/10 | 14/14/0 | --
   | Devlink | 25 | 15/17 | 25/25/2 | --
+ |  |  |  | Expected by End of Jun-23 /<br>Actual (including PRs in progress) | Expected by End of Jul-23 /<br>Actual (including PRs in progress) / Not merged PRs | --
+___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 100 | _70 / 0_ | _100 / 0 / 0_ | --
+  | ECMP | 7 | 7/0 | 7/0/0 | --
+  | LACP | 3 | 3/0 | 3/0/0 | --
+  | LACP Interaction | 15 | 15/0 | 15/0/0 | --
+  | LLDP | 17 | 10/0 | 17/0/0 | --
+  | STP/RSTP | 25 | 5/0 | 14/0/0 | --
+  | HardDrop Counters | 3 | 3/0 | 3/0/0 | --
+  | Table Sizes | 3 | 3/0 | 3/0/0 | --
+  | ifupdown2 | 9 | 5/0 | 9/0/0 | --
+  | VRRP | 18 | 10/0 | 18/0/0 | --
