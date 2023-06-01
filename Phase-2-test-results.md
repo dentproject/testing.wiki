@@ -23,7 +23,7 @@
 Opened issues:
 * [test_igmp_snooping_modified_query fails with absent Mdb entry for port](https://github.com/dentproject/testing/issues/337)
 * [Several storm_control tests fail on Aldrin2](https://github.com/dentproject/testing/issues/339)
-* [test_port_isolation_interaction_route_between_vlan_devices fails due to the absence of expected traffic](https://github.com/dentproject/testing/issues/338)
+* [test_port_isolation_interaction_route_between_vlan_devices fails due to the absence of expected traffic](https://github.com/dentproject/testing/issues/338) - [Add port_isolation_vlan_interfaces test](https://github.com/dentproject/testing/pull/344)
 
 
 *AC3x, TN48M-P-DN*
@@ -39,5 +39,5 @@ Opened issues:
 Opened issues:
 * [test_igmp_snooping_modified_query fails with absent Mdb entry for port](https://github.com/dentproject/testing/issues/337)
 * [Several tests fail on testbed connected to specific Ixia Card due to invalid checksum](https://github.com/dentproject/testing/issues/330)
-* [test_port_isolation_interaction_route_between_vlan_devices fails due to the absence of expected traffic](https://github.com/dentproject/testing/issues/338)
-* [Devlink single block test fails with invalid CPU trap rate](https://github.com/dentproject/testing/issues/343)
+* [test_port_isolation_interaction_route_between_vlan_devices fails due to the absence of expected traffic](https://github.com/dentproject/testing/issues/338) - [Add port_isolation_vlan_interfaces test](https://github.com/dentproject/testing/pull/344)
+* [Devlink single block test fails with invalid CPU trap rate](https://github.com/dentproject/testing/issues/343) - [Regression fixes](https://github.com/dentproject/testing/pull/340)
