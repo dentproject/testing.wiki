@@ -18,7 +18,7 @@ ___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90
   | Storm Control | 14 | 10/10 | 14/14/0 | --
   | Devlink | 25 | 15/17 | 25/25/2 | --
  |  |  |  | Expected by End of Jun-23 /<br>Actual (including PRs in progress) | Expected by End of Jul-23 /<br>Actual (including PRs in progress) / Not merged PRs | --
-___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 100 | _70 / 0_ | _100 / 0 / 0_ | --
+___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 100 | _61 / 0_ | _100 / 0 / 0_ | --
   | ECMP | 7 | 7/0 | 7/0/0 | --
   | LACP | 3 | 3/0 | 3/0/0 | --
   | LACP Interaction | 15 | 15/0 | 15/0/0 | --
