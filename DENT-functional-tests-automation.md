@@ -23,8 +23,8 @@ ___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 10
   | LACP | 3 | 3/0 | 3/0/0 | --
   | LACP Interaction | 15 | 15/0 | 15/0/0 | --
   | LLDP | 17 | 10/0 | 17/0/0 | --
-  | STP/RSTP | 25 | 5/0 | 14/0/0 | --
-  | HardDrop Counters | 3 | 3/0 | 3/0/0 | --
-  | Table Sizes | 3 | 3/0 | 3/0/0 | --
+  | STP/RSTP | 25 | 5/2 | 14/0/0 | --
+  | HardDrop Counters | 3 | 3/3 | 3/0/0 | --
+  | Table Sizes | 3 | 3/3 | 3/0/0 | --
   | ifupdown2 | 9 | 5/0 | 9/0/0 | --
-  | VRRP | 18 | 10/0 | 18/0/0 | --
+  | VRRP | 18 | 10/6 | 18/0/0 | --
