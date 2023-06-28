@@ -1,12 +1,15 @@
 | Phase   | Features                                                   | SoW Count | Real Count |
 | ------- | -----------------------------------------------------------| --------- | ---------- |
-| Phase 3 | IGMP Snooping - from scratch. All other - provided by MISL | 90        | 90         |
-|         | Port Isolation                                             | 11        | 11         |
-|         | Policer DP                                                 | 18        | 18         |
-|         | IPv6                                                       | 15        | 15         |
-|         | IGMP Snooping                                              | 7         | 7          |
-|         | Storm Control                                              | 14        | 14         |
-|         | Devlink                                                    | 25        | 25         |
+| Phase 3 |                                                            | 100       | -          |
+|         | ECMP                                                       | 7         | -          |
+|         | LACP                                                       | 3         | -          |
+|         | LACP Interaction                                           | 15        | -          |
+|         | LLDP                                                       | 17        | -          |
+|         | STP RSTP                                                   | 25        | -          |
+|         | HardDropCounters                                           | 3         | -          |
+|         | Table Sizes                                                | 3         | -          |
+|         | ifupdown2                                                  | 9         | -          |
+|         | VRRP                                                       | 18        | -          |
 
 **Test Run Status**
 
