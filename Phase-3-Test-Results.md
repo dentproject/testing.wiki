@@ -23,7 +23,9 @@
 | SKIPPED | 25    | 25    |
 | Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) |
 
+
 Opened issues:
+
 
 *AC3x, TN48M-P-DN*
 | Status  | 06/24 | 07/02 |
@@ -35,6 +37,10 @@ Opened issues:
 | SKIPPED | 8     | 13    |
 | Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html)|
 
+
+Opened issues:
+
+
 VRRP tests (2 x Alrdin2, 1 x AC3x)
 | Status  | 06/24 | 07/02 |
 |-------- |-------|-------|
@@ -45,4 +51,3 @@ VRRP tests (2 x Alrdin2, 1 x AC3x)
 | SKIPPED | 8     | 13    |
 | Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/test_vrrp.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/test_vrrp.html) |
 
-Opened issues:
