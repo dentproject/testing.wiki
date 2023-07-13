@@ -1,15 +1,15 @@
 | Phase   | Features                                                   | SoW Count | Real Count |
 | ------- | -----------------------------------------------------------| --------- | ---------- |
-| Phase 3 |                                                            | 100       | -          |
+| Phase 3 |                                                            | 100       | 89         |
 |         | ECMP                                                       | 7         | 7          |
 |         | LACP                                                       | 3         | 3          |
 |         | LACP Interaction                                           | 15        | 16         |
 |         | LLDP                                                       | 17        | 17         |
-|         | STP RSTP                                                   | 25        | -          |
+|         | STP RSTP                                                   | 25        | 24         |
 |         | HardDropCounters                                           | 3         | 3          |
 |         | Table Sizes                                                | 3         | 3          |
-|         | ifupdown2                                                  | 9         | -          |
-|         | VRRP                                                       | 18        | -          |
+|         | ifupdown2                                                  | 9         | 0          |
+|         | VRRP                                                       | 18        | 16         |
 
 **Test Run Status**
 
