@@ -42,12 +42,12 @@ Opened issues:
 
 
 VRRP tests (2 x Alrdin2, 1 x AC3x)
-| Status  | 06/24 | 07/02 |
-|-------- |-------|-------|
-| PASS    | 225   | 251   |
-| FAIL    | 30    | 24    |
-| XPASS   | 0     | 0     |
-| XFAIL   | 2     | 2     |
-| SKIPPED | 8     | 13    |
-| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/test_vrrp.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/test_vrrp.html) |
+| Status  | 06/24 | 07/02 | 07/08 |
+|-------- |-------|-------|-------|
+| PASS    | 6     | 6     | 15    |
+| FAIL    | 0     | 0     | 0     |
+| XPASS   | 0     | 0     | 0     |
+| XFAIL   | 0     | 0     | 0     |
+| SKIPPED | 0     | 0     | 0     |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/test_vrrp.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/test_vrrp.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/test_vrrp.html) |
 
