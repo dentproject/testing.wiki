@@ -14,28 +14,28 @@
 **Test Run Status**
 
 *Aldrin2, AS5114*
-| Status  | 06/24 | 07/02 |
-|-------- |-------|-------|
-| PASS    | 225   | 245   |
-| FAIL    | 13    | 18    |
-| XPASS   | 0     | 0     |
-| XFAIL   | 2     | 2     |
-| SKIPPED | 25    | 25    |
-| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) |
+| Status  | 06/24 | 07/02 | 07/08 |
+|-------- |-------|-------|-------|
+| PASS    | 225   | 245   | 255   |
+| FAIL    | 13    | 18    | 11    |
+| XPASS   | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     |
+| SKIPPED | 25    | 25    | 35    |
+| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_agg1_suite_group_functional.html) |
 
 
 Opened issues:
 
 
 *AC3x, TN48M-P-DN*
-| Status  | 06/24 | 07/02 |
-|-------- |-------|-------|
-| PASS    | 225   | 251   |
-| FAIL    | 30    | 24    |
-| XPASS   | 0     | 0     |
-| XFAIL   | 2     | 2     |
-| SKIPPED | 8     | 13    |
-| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html)|
+| Status  | 06/24 | 07/02 | 07/08 |
+|-------- |-------|-------|-------|
+| PASS    | 225   | 251   | 253   |
+| FAIL    | 30    | 24    | 9     |
+| XPASS   | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     |
+| SKIPPED | 8     | 13    | 20    |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_infra2_suite_group_functional.html)| [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_infra2_suite_group_functional.html)|
 
 
 Opened issues:
