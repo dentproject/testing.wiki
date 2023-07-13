@@ -17,14 +17,14 @@ ___Phase 2___ | _Specified tests are ported from tests provided by Marvell_ | 90
   | IGMP Snooping | 7 | 7/6 | 7/7/0 | --
   | Storm Control | 14 | 10/10 | 14/14/0 | --
   | Devlink | 25 | 15/17 | 25/25/2 | --
- |  |  |  | Expected by End of Jun-23 /<br>Actual (including PRs in progress) | Expected by End of Jul-23 /<br>Actual (including PRs in progress) / Not merged PRs | --
-___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 100 | _61 / 0_ | _100 / 0 / 0_ | --
-  | ECMP | 7 | 7/7 | 7/0/0 | --
-  | LACP | 3 | 3/3 | 3/0/0 | --
-  | LACP Interaction | 15 | 15/16 | 15/0/0 | --
-  | LLDP | 17 | 10/16 | 17/0/0 | --
-  | STP/RSTP | 25 | 5/9 | 14/0/0 | --
-  | HardDrop Counters | 3 | 3/3 | 3/0/0 | --
-  | Table Sizes | 3 | 3/3 | 3/0/0 | --
-  | ifupdown2 | 9 | 5/0 | 9/0/0 | --
-  | VRRP | 18 | 10/13 | 18/0/0 | --
+ |  |  |  | Expected by End of Jun-23 /<br>Actual (including PRs in progress) | Expected by End of Jul-23 /<br>Actual (including PRs in progress) | --
+___Phase 3___ | _Specified tests are ported from tests provided by Marvell_ | 100 | _61 / 0_ | _100 / 89 / 0_ | --
+  | ECMP | 7 | 7/7 | 7/7 | --
+  | LACP | 3 | 3/3 | 3/3 | --
+  | LACP Interaction | 15 | 15/16 | 15/16 | --
+  | LLDP | 17 | 10/16 | 17/17 | --
+  | STP/RSTP | 25 | 5/9 | 25/24 | --
+  | HardDrop Counters | 3 | 3/3 | 3/3 | --
+  | Table Sizes | 3 | 3/3 | 3/3 | --
+  | ifupdown2 | 9 | 5/0 | 9/0 | --
+  | VRRP | 18 | 10/13 | 18/16 | --
