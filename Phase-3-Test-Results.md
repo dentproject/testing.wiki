@@ -14,31 +14,40 @@
 **Test Run Status**
 
 *Aldrin2, AS5114*
-| Status  | 06/24 | 07/02 | 07/08 | 07/14 |
-|-------- |-------|-------|-------|-------|
-| PASS    | 225   | 245   | 255   | 259   |
-| FAIL    | 13    | 18    | 11    | 14    |
-| XPASS   | 0     | 0     | 0     | 0     |
-| XFAIL   | 2     | 2     | 2     | 2     |
-| SKIPPED | 25    | 25    | 35    | 38    |
-| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_agg1_suite_group_functional.html) |
+| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/25 |
+|-------- |-------|-------|-------|-------|-------|
+| PASS    | 225   | 245   | 255   | 259   | 269   |
+| FAIL    | 13    | 18    | 11    | 14    | 12    |
+| XPASS   | 0     | 0     | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     | 2     | 2     |
+| SKIPPED | 25    | 25    | 35    | 38    | 38    |
+| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_agg1_suite_group_functional.html) |
 
 
-Opened issues:
-
+Open issues:
+* LACP - 2 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
+* ifupdown - 2 fails, fixed in https://github.com/dentproject/testing/pull/380
+* LACP - 2 fails due to DENT build with no VRF support - https://github.com/dentproject/testing/issues/352
+* LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
+* QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
 
 *AC3x, TN48M-P-DN*
-| Status  | 06/24 | 07/02 | 07/08 | 07/14 |
-|-------- |-------|-------|-------|-------|
-| PASS    | 225   | 251   | 253   | 257   |
-| FAIL    | 30    | 24    | 9     | 12    |
-| XPASS   | 0     | 0     | 0     | 0     |
-| XFAIL   | 2     | 2     | 2     | 2     |
-| SKIPPED | 8     | 13    | 20    | 23    |
-| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_infra2_suite_group_functional.html) |
+| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/14 |
+|-------- |-------|-------|-------|-------|-------|
+| PASS    | 225   | 251   | 253   | 257   | 260   |
+| FAIL    | 30    | 24    | 9     | 12    | 17    |
+| XPASS   | 0     | 0     | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     | 2     | 2     |
+| SKIPPED | 8     | 13    | 20    | 23    | 42    |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_infra2_suite_group_functional.html) |
 
 
-Opened issues:
+Open issues:
+* 5 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
+* ifupdown - 2 fails, fixed in https://github.com/dentproject/testing/pull/380
+* IPv6 - 1 fail due to https://github.com/dentproject/testing/issues/330
+* LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
+* QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
 
 
 VRRP tests (2 x Alrdin2, 1 x AC3x)
