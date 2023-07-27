@@ -26,7 +26,7 @@
 
 Open issues:
 * LACP - 2 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
-* ifupdown - 2 fails, fixed in https://github.com/dentproject/testing/pull/380
+* IGMP - 6 fails, under debug
 * LACP - 2 fails due to DENT build with no VRF support - https://github.com/dentproject/testing/issues/352
 * LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
 * QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
@@ -46,6 +46,7 @@ Open issues:
 * 5 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
 * ifupdown - 2 fails, fixed in https://github.com/dentproject/testing/pull/380
 * IPv6 - 1 fail due to https://github.com/dentproject/testing/issues/330
+* IGMP - 7 fails due to https://github.com/dentproject/testing/issues/330
 * LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
 * QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
 
