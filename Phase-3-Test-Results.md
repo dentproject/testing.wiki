@@ -14,42 +14,46 @@
 **Test Run Status**
 
 *Aldrin2, AS5114*
-| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/25 |
-|-------- |-------|-------|-------|-------|-------|
-| PASS    | 225   | 245   | 255   | 259   | 269   |
-| FAIL    | 13    | 18    | 11    | 14    | 12    |
-| XPASS   | 0     | 0     | 0     | 0     | 0     |
-| XFAIL   | 2     | 2     | 2     | 2     | 2     |
-| SKIPPED | 25    | 25    | 35    | 38    | 38    |
-| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_agg1_suite_group_functional.html) |
+| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/25 | 08/02 |
+|-------- |-------|-------|-------|-------|-------|-------|
+| PASS    | 225   | 245   | 255   | 259   | 269   | 273   |
+| FAIL    | 13    | 18    | 11    | 14    | 12    | 8     |
+| XPASS   | 0     | 0     | 0     | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     | 2     | 2     | 2     |
+| SKIPPED | 25    | 25    | 35    | 38    | 38    | 38    |
+| Report  | [Link 1](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_agg1_suite_group_functional.html)<br> [Link 2](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_agg1_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-08-02/basic_agg1_suite_group_functional.html) |
 
+The most recent fails:
+* (1) ifupdown fail, fixed in https://github.com/dentproject/testing/pull/380
+* (1) IGMP fail due to https://github.com/dentproject/testing/issues/337
+* (4) LACP fails, fixed in https://github.com/dentproject/testing/pull/389
+* (1) Policer fail, fixed in https://github.com/dentproject/testing/pull/389
+* (1) STP fail, fixed in https://github.com/dentproject/testing/pull/389
 
-Open issues:
-* LACP - 2 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
-* IGMP - 6 fails, under debug
-* LACP - 2 fails due to DENT build with no VRF support - https://github.com/dentproject/testing/issues/352
-* LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
-* QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
+Skipped tests:
+* (19) L1 tests due to unsupported port speeds on Ixia card
+* (19) VRRP tests are run separately
 
 *AC3x, TN48M-P-DN*
-| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/14 |
-|-------- |-------|-------|-------|-------|-------|
-| PASS    | 225   | 251   | 253   | 257   | 260   |
-| FAIL    | 30    | 24    | 9     | 12    | 17    |
-| XPASS   | 0     | 0     | 0     | 0     | 0     |
-| XFAIL   | 2     | 2     | 2     | 2     | 2     |
-| SKIPPED | 8     | 13    | 20    | 23    | 42    |
-| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_infra2_suite_group_functional.html) |
+| Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/25 | 08/02 |
+|-------- |-------|-------|-------|-------|-------|-------|
+| PASS    | 225   | 251   | 253   | 257   | 260   | 280   |
+| FAIL    | 30    | 24    | 9     | 12    | 17    | 6     |
+| XPASS   | 0     | 0     | 0     | 0     | 0     | 0     |
+| XFAIL   | 2     | 2     | 2     | 2     | 2     | 2     |
+| SKIPPED | 8     | 13    | 20    | 23    | 42    | 33    |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-06-24/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-02/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-08/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-14/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-07-25/basic_infra2_suite_group_functional.html) | [Link](https://plvisiondevs.github.io/dent-test-results/2023-08-02/basic_infra2_suite_group_functional.html) |
 
+The most recent fails:
+* (2) L1 fails due to new card added, fixed in https://github.com/dentproject/testing/pull/389
+* (1) ifupdown fail, fixed in https://github.com/dentproject/testing/pull/380
+* (1) IGMP fail due to https://github.com/dentproject/testing/issues/337
+* (1) IPv6 fail, fixed in https://github.com/dentproject/testing/pull/389
+* (1) STP fail, fixed in https://github.com/dentproject/testing/pull/389
 
-Open issues:
-* 5 fails because API calls to Ixia fail with timeout error - https://github.com/dentproject/testing/issues/155
-* ifupdown - 2 fails, fixed in https://github.com/dentproject/testing/pull/380
-* IPv6 - 1 fail due to https://github.com/dentproject/testing/issues/330
-* IGMP - 7 fails due to https://github.com/dentproject/testing/issues/330
-* LLDP - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
-* QoS - 1 fail, fixed in https://github.com/dentproject/testing/pull/380
-
+Skipped tests:
+* (14) L1 tests due to unsupported port speeds on Ixia card
+* (19) VRRP tests are run separately
 
 VRRP tests (2 x Alrdin2, 1 x AC3x)
 | Status  | 06/24 | 07/02 | 07/08 | 07/14 |
