@@ -21,7 +21,7 @@
 | XPASS   | 0     |
 | XFAIL   | 2     |
 | SKIPPED | 20    |
-| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-08-11/basic_sit_suite_group_functional.html)|
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-08-11/sit_suite_group_functional.html)|
 
 The most recent fails:
 * (1) devlink fail, fixed in https://github.com/dentproject/testing/pull/389
