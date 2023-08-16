@@ -13,6 +13,26 @@
 
 **Test Run Status**
 
+*SIT setup*
+| Status  | 08/11 |
+|-------- |-------|
+| PASS    | 293   |
+| FAIL    | 6     |
+| XPASS   | 0     |
+| XFAIL   | 2     |
+| SKIPPED | 20    |
+| Report  | [Link](https://plvisiondevs.github.io/dent-test-results/2023-08-11/basic_sit_suite_group_functional.html)|
+
+The most recent fails:
+* (1) devlink fail, fixed in https://github.com/dentproject/testing/pull/389
+* (1) IGMP fail due to https://github.com/dentproject/testing/issues/337
+* (1) IPv6 fail due to https://github.com/dentproject/testing/issues/391
+* (2) LACP fails due to https://github.com/dentproject/testing/issues/352
+* (1) LACP fail due to [{'ixia': {'command': 'stop_traffic', 'rc': -1, 'result': ' Timeout - no response after 20s.\n'}}]
+
+Skipped tests:
+* (20) L1 tests due to unsupported port speeds on Ixia card
+
 *Aldrin2, AS5114*
 | Status  | 06/24 | 07/02 | 07/08 | 07/14 | 07/25 | 08/02 |
 |-------- |-------|-------|-------|-------|-------|-------|
